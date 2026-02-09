@@ -1,0 +1,10 @@
+Epoch 60/60
+Chlorella precision (class 0): 0.7604
+Chlorella recall    (class 0): 0.9706
+
+Confusion matrix:
+[[165   5   0   0   0]
+ [  4  27  13  0   0]
+ [  0   8 125  0   0]
+ [  7  25   3  0   0]
+ [ 41   3   0  0   0]]

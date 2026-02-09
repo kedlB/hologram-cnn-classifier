@@ -1,0 +1,9 @@
+Model: SimpleCNN
+Input: 224x224 grayscale
+Epochs: 60
+Optimizer: Adam (lr=1e-3)
+Scheduler: ReduceLROnPlateau
+
+Best validation loss: 0.6481
+Chlorella precision: 0.7604
+Chlorella recall:    0.9706
